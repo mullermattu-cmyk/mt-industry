@@ -1,0 +1,121 @@
+
+.admin-login {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(166, 0, 12, 0.12),
+      transparent 55%
+    ),
+    #00000C;
+  padding: 25px;
+  color: #ffffff;
+  font-family: inherit;
+}
+
+.admin-login-box {
+  width: 100%;
+  max-width: 420px;
+  padding: 55px 45px;
+  border: 1px solid rgba(166, 0, 12, 0.35);
+  background: rgba(255, 255, 255, 0.025);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-eyebrow {
+  color: #C8101E;
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.admin-login-box h1 {
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 1px;
+  margin: 0 0 12px;
+}
+
+.admin-subtitle {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.admin-login-box label {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.admin-login-box input {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 15px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 25px;
+  transition: border-color 0.3s ease;
+}
+
+.admin-login-box input:focus {
+  border-color: #E50012;
+}
+
+.admin-login-box input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+
+.admin-login-box button {
+  margin-top: 10px;
+  padding: 16px;
+  background: linear-gradient(
+    135deg,
+    #54201F 0%,
+    #3B1515 55%,
+    #28100F 100%
+  );
+  color: #E8DADA;
+  border: 1px solid rgba(160, 75, 70, 0.25);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.admin-login-box button:hover {
+  filter: brightness(1.2);
+  transform: translateY(-2px);
+}
+
+.admin-footer {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.25);
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 40px;
+}
+
+@media (max-width: 480px) {
+  .admin-login-box {
+    padding: 40px 25px;
+  }
+
+  .admin-login-box h1 {
+    font-size: 27px;
+  }
+}
